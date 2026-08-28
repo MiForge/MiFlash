@@ -39,9 +39,7 @@ miflash /path/to/roms
 
 ## Notes
 
-On Termux you'll need the [Termux:API](https://github.com/termux/termux-api/releases/latest) app, and a storage permission prompt the first time — accept it.
-
-On Windows, only ROMs that ship `.bat` flash scripts are supported.
+On Termux(without root) you'll need the [Termux:API](https://github.com/termux/termux-api/releases/latest) app.
 
 <div align="center">
 
