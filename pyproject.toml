@@ -1,0 +1,34 @@
+[project]
+version = "1.0.0"
+name = "miflash"
+description = "Flash Xiaomi fastboot ROMs on Termux, Linux, macOS, or Windows"
+readme = "README.md"
+authors = [{name = "offici5l"}]
+license = "MIT"
+
+keywords = ["xiaomi", "miflash", "fastboot", "flash", "bootloader", "MIUI", "HyperOS", "Tools"]
+
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Programming Language :: Python :: 3",
+    "Operating System :: OS Independent"
+]
+
+requires-python = ">=3.7"
+
+dependencies = [
+    "rich"
+]
+
+[project.urls]
+Repository = "https://github.com/MiForge/miflash"
+
+[project.scripts]
+miflash = "miflash.cli:main"
+
+[build-system]
+requires = ["setuptools>=77", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
