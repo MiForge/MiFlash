@@ -29,8 +29,6 @@ pip install miflash
 miflash
 ```
 
-Scans for `.tgz` ROMs (current directory, or shared storage on Termux), lets you pick one, extracts it if needed, lets you pick a flash script, waits for your device in fastboot mode, then flashes it. fastboot itself is handled automatically, nothing to install by hand.
-
 To scan a specific folder:
 
 ```bash
@@ -39,7 +37,7 @@ miflash /path/to/roms
 
 ## Notes
 
-On Termux(without root) you'll need the [Termux:API](https://github.com/termux/termux-api/releases/latest) app.
+On Termux (without root) you'll need the [Termux:API](https://github.com/termux/termux-api/releases/latest) app.
 
 <div align="center">
 
